@@ -1,0 +1,14 @@
+C:\Users\macie\Desktop\OOP\MojeZadania\bin\Debug\net10.0\MojeZadania.exe
+C:\Users\macie\Desktop\OOP\MojeZadania\bin\Debug\net10.0\MojeZadania.deps.json
+C:\Users\macie\Desktop\OOP\MojeZadania\bin\Debug\net10.0\MojeZadania.runtimeconfig.json
+C:\Users\macie\Desktop\OOP\MojeZadania\bin\Debug\net10.0\MojeZadania.dll
+C:\Users\macie\Desktop\OOP\MojeZadania\bin\Debug\net10.0\MojeZadania.pdb
+C:\Users\macie\Desktop\OOP\MojeZadania\obj\Debug\net10.0\MojeZadania.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\macie\Desktop\OOP\MojeZadania\obj\Debug\net10.0\MojeZadania.AssemblyInfoInputs.cache
+C:\Users\macie\Desktop\OOP\MojeZadania\obj\Debug\net10.0\MojeZadania.AssemblyInfo.cs
+C:\Users\macie\Desktop\OOP\MojeZadania\obj\Debug\net10.0\MojeZadania.csproj.CoreCompileInputs.cache
+C:\Users\macie\Desktop\OOP\MojeZadania\obj\Debug\net10.0\MojeZadania.dll
+C:\Users\macie\Desktop\OOP\MojeZadania\obj\Debug\net10.0\refint\MojeZadania.dll
+C:\Users\macie\Desktop\OOP\MojeZadania\obj\Debug\net10.0\MojeZadania.pdb
+C:\Users\macie\Desktop\OOP\MojeZadania\obj\Debug\net10.0\MojeZadania.genruntimeconfig.cache
+C:\Users\macie\Desktop\OOP\MojeZadania\obj\Debug\net10.0\ref\MojeZadania.dll
